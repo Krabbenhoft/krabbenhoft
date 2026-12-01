@@ -1,6 +1,6 @@
 [Back to Portfolio](./)
 
-Email Willaim Littleton at wlittleton@csuniv.edu for implementation details.
+Email William Littleton at wlittleton@csuniv.edu for implementation details.
 
 Senior Project: Automated Data Spillage Prevention & Retention Policy Enforcement for Hybrid File Storage
 ===================
