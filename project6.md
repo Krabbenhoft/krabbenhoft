@@ -9,11 +9,7 @@ Senior Project: Automated Data Spillage Prevention & Retention Policy Enforcemen
 -   **Grade:** A
 -   **Language(s):** Python
 -   **Source Code Repository:** [krabbenhoft/csci-499](https://github.com/Krabbenhoft/csci-499)  
-    (Please [email me](mailto:isaac.krabbenhoft@gmail.com) to request access.)
 -   **Final Report Document:** [krabbenhoft/csci-499/Final Report.pdf](https://github.com/Krabbenhoft/csci-499/blob/main/Final%20Report.pdf)
-
-    (Please [email me](mailto:isaac.krabbenhoft@gmail.com) to request access.)
-
 
 ## Project description
 The purpose of the project is to create a data governance pipeline that uses free open source tools to automatically scan files spread across both on premises SMB shares and remote files in OneDrive.
